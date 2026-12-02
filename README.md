@@ -1,4 +1,5 @@
 # Github-App-Installer
+__THIS IS DECREPIT AND WILL NOT BE GETTING UPDATES__
 > [!IMPORTANT]
 > Because of the Extent of languages in this repository, the Non-App Files may be out of date at some point. My main focus is on the .hta files, and I have trouble coding in C#. I also have trouble with the TypeScript file. All the files do the same thing.
 </br>
